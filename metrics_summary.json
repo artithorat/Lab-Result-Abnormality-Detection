@@ -1,0 +1,25 @@
+{
+  "total_lab_rows": 10961,
+  "admission_count": 435,
+  "anomaly_count": 22,
+  "mortality_positive_count": 40,
+  "best_params": {
+    "max_depth": 5,
+    "min_samples_split": 5,
+    "n_estimators": 200
+  },
+  "cv_roc_auc_mean": 0.6679,
+  "cv_roc_auc_std": 0.0559,
+  "test_roc_auc": 0.7294,
+  "test_accuracy": 0.8851,
+  "test_macro_f1": 0.6559,
+  "mortality_class_recall": 0.375,
+  "mortality_class_precision": 0.375,
+  "feature_cols": [
+    "Hemoglobin",
+    "Creatinine",
+    "DIAGNOSIS_COUNT",
+    "anomaly"
+  ],
+  "median_diagnosis_count": 9.0
+}
